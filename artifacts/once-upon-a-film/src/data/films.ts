@@ -32,6 +32,6 @@ export const SEGMENT = 6;
 
 const BASE = import.meta.env.BASE_URL;
 export const media = (p: string) => `${BASE}media/${p}`;
-export const poster = (id: string) => media(`${id === "vidya-screening" ? "vidya-screening-framed" : id}.jpg`);
+export const poster = (id: string) => media(`${id === "vidya-screening" ? "vidya-screening-alternate" : id}.jpg`);
 export const filmSrc = (id: string) => `/api/media/${id}.mp4`;
 export const byId = (id: string) => FILMS.find((f) => f.id === id)!;
