@@ -13,11 +13,11 @@ They are trademarks of their respective owners. No logo files are hotlinked at r
 | Sony LIV | https://www.freelogovectors.net/wp-content/uploads/2021/12/sonyliv-logo-freelogovectors.net_-400x400.png | Trimmed and resized |
 | Applause | https://www.applauseentertainment.in/images/applause-logo.png | Cropped to the shared APPLAUSE mark, without the Productions descriptor |
 | Tata | https://images.seeklogo.com/logo-png/13/1/tata-logo-png_seeklogo-135877.png | Trimmed and resized |
-| Cinthol | https://beastoftraal.com/wp-content/uploads/2012/10/cinthol-both.jpg | Extracted the actual packaging wordmark in monochrome |
+| Cinthol | User upload: cinthol_1795062336700.webp | Trimmed white margins and resized; preserved supplied red artwork |
 | Nike | https://cdn.worldvectorlogo.com/logos/nike-4-2.svg | Rasterised and resized |
 | Lodha | https://images.seeklogo.com/logo-png/45/1/lodha-logo-png_seeklogo-458540.png | Trimmed and resized |
 | Pepe Jeans | https://1000logos.net/wp-content/uploads/2019/12/Pepe-Jeans-Logo-500x281.jpg | Trimmed and resized |
 | Kalyan Jewellers | https://companieslogo.com/img/orig/KALYANKJIL.NS_BIG-a9f33113.png | Trimmed and resized |
-| Maharashtra Government | https://www.maharashtra.gov.in/images/logo_MH.png | Official state emblem; resized |
-| Uttar Pradesh Government | https://iconape.com/wp-content/files/ht/258391/png/uttar-pradesh-government-logo.png | Trimmed and resized |
+| Maharashtra Government | User upload: 911052113_1465492159022030_354034875342276941_n_1795062336700.jpeg | Trimmed white margins and resized; preserved emblem and Marathi lettering |
+| Uttar Pradesh Government | User upload: UP_Government_1795062336698.png | Trimmed white margins and resized; preserved supplied emblem |
 | Tokyo 2020 Olympics | https://images.seeklogo.com/logo-png/32/1/tokyo-2020-olympics-logo-png_seeklogo-322452.png | Trimmed and resized |
