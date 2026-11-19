@@ -1,4 +1,4 @@
-export type Category = "impact" | "brand" | "culture";
+export type Category = "impact" | "brand" | "culture" | "docu";
 
 export interface Film {
   id: string;
@@ -12,6 +12,7 @@ export const CATEGORY_LABEL: Record<Category, string> = {
   impact: "Public health & impact",
   brand: "Brand films",
   culture: "Culture & entertainment",
+  docu: "Docu & Web Series",
 };
 
 export const FILMS: Film[] = [
@@ -23,7 +24,7 @@ export const FILMS: Film[] = [
   { id: "hindustani", title: "Hindustani Way", client: "A. R. Rahman × Ananya Birla", category: "culture" },
   { id: "isuzu", title: "Your Success Multiplier", client: "ISUZU D-MAX", category: "brand" },
   { id: "raymond", title: "Custom Tailoring", client: "Raymond", category: "brand" },
-  { id: "hornbill", title: "Hornbill", client: "Hornbill Festival", category: "culture" },
+  { id: "hornbill", title: "Hornbill", client: "Hornbill Festival", category: "docu" },
   { id: "fitness", title: "Can Fitness Alone Prevent Cancer?", client: "Sanjeevani", category: "impact" },
   { id: "blenders-pride", title: "Wendell Rodricks - Blender's Pride Magical Nights", client: "Blender's Pride", category: "culture" },
   { id: "tata-tigor", title: "Tata Tigor", client: "Tata Motors", category: "brand" },
