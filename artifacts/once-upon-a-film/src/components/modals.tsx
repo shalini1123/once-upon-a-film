@@ -1,7 +1,8 @@
 import { useState } from "react";
 import * as D from "@radix-ui/react-dialog";
-import { X, ChevronLeft, ChevronRight, Download } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, Mail } from "lucide-react";
 import { Film, filmSrc, poster } from "@/data/films";
+import { STUDIO_EMAIL, enquiryLink } from "@/data/contact";
 
 const overlay = "fixed inset-0 z-50 bg-[hsl(195_30%_3%/0.92)] backdrop-blur-sm data-[state=open]:animate-in data-[state=open]:fade-in-0";
 
@@ -58,12 +59,9 @@ export function BriefModal({ open, onOpenChange }: { open: boolean; onOpenChange
   const save = (e: React.FormEvent) => {
     e.preventDefault();
     if (!valid) return;
-    localStorage.setItem("ouaf-brief", JSON.stringify(f));
+    try { localStorage.setItem("ouaf-brief", JSON.stringify(f)); } catch { /* Email remains available when browser storage is disabled. */ }
     const text = `ONCE UPON A FILM — PROJECT BRIEF\n${new Date().toDateString()}\n\nName: ${f.name}\nOrganisation: ${f.organisation || "-"}\nProject type: ${f.type}\nTimeline: ${f.timeline || "-"}\n\nThe story:\n${f.story}\n`;
-    const url = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
-    const a = document.createElement("a");
-    a.href = url; a.download = `brief-${f.name.trim().toLowerCase().replace(/\W+/g, "-")}.txt`; a.click();
-    URL.revokeObjectURL(url);
+    window.location.href = enquiryLink(`Project enquiry from ${f.name.trim()} — Once Upon a Film`, text);
     setSaved(true);
   };
 
@@ -79,7 +77,7 @@ export function BriefModal({ open, onOpenChange }: { open: boolean; onOpenChange
           </div>
           <D.Title className="text-4xl md:text-5xl font-semibold tracking-tight mt-3">Tell us the story <span className="serif italic text-primary">you want told.</span></D.Title>
           <D.Description className="mt-4 text-muted-foreground">
-            Our contact details are coming soon. Until then, draft your brief here — it is saved in this browser and downloaded as a file, ready to share when we connect. Nothing is sent anywhere.
+            Tell us about your project, or email <a href={enquiryLink()} className="text-primary underline">{STUDIO_EMAIL}</a> directly. The button opens your email app with your brief ready to review. You’ll need to press Send there.
           </D.Description>
           <form onSubmit={save} className="mt-8 grid gap-6">
             <div className="grid md:grid-cols-2 gap-6">
@@ -94,9 +92,9 @@ export function BriefModal({ open, onOpenChange }: { open: boolean; onOpenChange
             <label className="block"><span className="mono text-[11px] text-muted-foreground">The story *</span>
               <textarea required rows={4} value={f.story} onChange={set("story")} placeholder="Who needs to feel what, and why now?" className={field + " resize-none"} data-testid="input-story" /></label>
             <div className="flex flex-col md:flex-row md:items-center gap-4 justify-between">
-              <p className="text-sm text-primary min-h-5" role="status" data-testid="status-brief">{saved ? "Brief saved to this browser and downloaded." : ""}</p>
+              <p className="text-sm text-primary min-h-5" role="status" data-testid="status-brief">{saved ? "Email requested. Review and send it in your email app. If nothing opened, use the email link above." : ""}</p>
               <button type="submit" disabled={!valid} data-testid="button-save-brief" className="inline-flex items-center justify-center gap-3 bg-primary text-primary-foreground px-6 py-4 font-semibold disabled:opacity-40 hover:bg-foreground transition-colors">
-                <Download className="h-4 w-4" />Save &amp; download brief
+                <Mail className="h-4 w-4" />Email project brief
               </button>
             </div>
           </form>

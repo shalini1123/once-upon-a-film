@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Play, Pause, ArrowUpRight, Menu, X } from "lucide-react";
 import { FILMS, REEL_ORDER, SEGMENT, CATEGORY_LABEL, Category, Film, byId, media, poster } from "@/data/films";
 import { FilmModal, BriefModal } from "@/components/modals";
+import { STUDIO_EMAIL, enquiryLink } from "@/data/contact";
 
 function useReveal() {
   useEffect(() => {
@@ -205,7 +206,7 @@ function Closing({ onBrief }: { onBrief: () => void }) {
     <section id="contact" className="relative px-5 md:px-10 py-28 md:py-44 border-t border-border text-center overflow-hidden">
       <p className="reveal mono text-xs text-primary">Fade in</p>
       <h2 className="reveal text-[clamp(3rem,10vw,10rem)] leading-[0.85] font-bold tracking-[-0.04em] mt-6">Every story<br />starts with <span className="serif italic font-normal text-primary">you.</span></h2>
-      <p className="reveal mt-8 text-lg text-muted-foreground max-w-lg mx-auto">Contact details are coming soon. Draft your project brief now and keep it ready.</p>
+      <p className="reveal mt-8 text-lg text-muted-foreground max-w-lg mx-auto">Have a story in mind? Let’s make it a film.<br /><a href={enquiryLink()} className="text-primary underline underline-offset-4">{STUDIO_EMAIL}</a></p>
       <button onClick={onBrief} className="reveal mt-10 inline-flex items-center gap-3 bg-primary text-primary-foreground px-8 py-5 text-lg font-semibold hover:bg-foreground transition-colors" data-testid="button-start-brief">Start a project brief <ArrowUpRight className="h-5 w-5" /></button>
     </section>
   );
@@ -229,7 +230,7 @@ export default function Home() {
       <Closing onBrief={() => setBrief(true)} />
       <footer className="px-5 md:px-10 py-10 border-t border-border flex flex-col md:flex-row gap-6 justify-between items-center">
         <div className="flex items-center gap-3"><img src={media("logo.jpg")} alt="Once Upon a Film" className="h-12 w-12" /><span className="mono text-xs">Once Upon a Film</span></div>
-        <p className="mono text-[11px] text-muted-foreground">Contact details coming soon · © {new Date().getFullYear()} Once Upon a Film</p>
+        <p className="mono text-[11px] text-muted-foreground"><a href={enquiryLink()} className="hover:text-primary">{STUDIO_EMAIL}</a> · © {new Date().getFullYear()} Once Upon a Film</p>
       </footer>
       <FilmModal film={film} list={modalList} onChange={setFilm} />
       <BriefModal open={brief} onOpenChange={setBrief} />
