@@ -3,6 +3,7 @@ import { Play, Pause, ArrowUpRight, Menu, X } from "lucide-react";
 import { FILMS, REEL_ORDER, SEGMENT, CATEGORY_LABEL, Category, Film, byId, media, poster } from "@/data/films";
 import { FilmModal, BriefModal } from "@/components/modals";
 import { STUDIO_EMAIL, enquiryLink } from "@/data/contact";
+import { CollaboratorTickers } from "@/components/collaborator-tickers";
 
 function useReveal() {
   useEffect(() => {
@@ -172,18 +173,6 @@ function Work({ onOpen, filter, setFilter, list }: { onOpen: (f: Film) => void; 
   );
 }
 
-function Marquee() {
-  const names = FILMS.map((f) => f.client).filter((c, i, a) => a.indexOf(c) === i);
-  const row = [...names, ...names];
-  return (
-    <div className="py-10 border-y border-border overflow-hidden bg-primary text-primary-foreground" aria-label="Clients and collaborators">
-      <div className="marquee flex gap-14 whitespace-nowrap w-max">
-        {row.map((n, i) => <span key={i} className="text-4xl md:text-6xl font-bold tracking-tight flex items-center gap-14">{n}<span className="serif italic font-normal">&amp;</span></span>)}
-      </div>
-    </div>
-  );
-}
-
 function Founder() {
   return (
     <section id="founder" className="px-5 md:px-10 py-24 md:py-40 grid md:grid-cols-12 gap-10 items-center">
@@ -224,7 +213,7 @@ export default function Home() {
       <Nav onBrief={() => setBrief(true)} />
       <Hero onWatch={setFilm} />
       <Genesis />
-      <Marquee />
+      <CollaboratorTickers />
       <Work onOpen={setFilm} filter={filter} setFilter={setFilter} list={list} />
       <Founder />
       <Closing onBrief={() => setBrief(true)} />
