@@ -100,8 +100,8 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 button, a { touch-action: manipulation; }
 .showreel { min-height: 100svh; }
 .showreel-content { padding-top: 9rem; padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
-.site-nav { padding-top: env(safe-area-inset-top); height: calc(5rem + env(safe-area-inset-top)); }
-.mobile-navigation { max-height: calc(100dvh - 5rem - env(safe-area-inset-top)); overflow-y: auto; }
+.site-nav { padding-top: env(safe-area-inset-top); height: calc(6rem + env(safe-area-inset-top)); }
+.mobile-navigation { max-height: calc(100dvh - 6rem - env(safe-area-inset-top)); overflow-y: auto; }
 .brief-dialog { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
 .brief-dialog label { min-width: 0; }
 .film-dialog { padding-top: max(1.5rem, env(safe-area-inset-top)); padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }

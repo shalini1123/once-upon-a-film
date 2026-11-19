@@ -28,10 +28,9 @@ function Nav({ onBrief }: { onBrief: () => void }) {
   const links = [["Work", "#work"], ["Studio", "#studio"], ["Founder", "#founder"]];
   return (
     <header className={`fixed top-0 inset-x-0 z-40 transition-colors duration-500 ${solid || open ? "bg-background/90 backdrop-blur-md" : "bg-gradient-to-b from-black/60 to-transparent"}`}>
-      <nav className="site-nav flex items-center justify-between px-5 md:px-10 h-20" aria-label="Main">
+      <nav className="site-nav flex items-center justify-between px-5 md:px-10" aria-label="Main">
         <a href="#top" className="flex items-center gap-3" data-testid="link-home">
-          <img src={media("logo.jpg")} alt="Once Upon a Film logo" className="h-11 w-11 object-cover" />
-          <span className="mono text-xs hidden sm:block">Once Upon a Film</span>
+          <img src={media("logo.jpg")} alt="Once Upon a Film logo" className="h-16 w-16 md:h-20 md:w-20 object-contain" />
         </a>
         <div className="hidden md:flex items-center gap-10 text-sm">
           {links.map(([l, h]) => <a key={h} href={h} className="relative py-1 after:absolute after:left-0 after:bottom-0 after:h-px after:w-full after:bg-primary after:scale-x-0 after:origin-left hover:after:scale-x-100 after:transition-transform" data-testid={`link-${l.toLowerCase()}`}>{l}</a>)}
@@ -216,8 +215,8 @@ export default function Home() {
       <Founder />
       <Closing onBrief={() => setBrief(true)} />
       <footer className="px-5 md:px-10 py-10 border-t border-border flex flex-col md:flex-row gap-6 justify-between items-center">
-        <div className="flex items-center gap-3"><img src={media("logo.jpg")} alt="Once Upon a Film" className="h-12 w-12" /><span className="mono text-xs">Once Upon a Film</span></div>
-        <p className="mono text-[11px] text-muted-foreground text-center md:text-right leading-6 break-words"><a href={enquiryLink()} className="inline-flex min-h-11 items-center hover:text-primary">{STUDIO_EMAIL}</a><br className="md:hidden" /> · © {new Date().getFullYear()} Once Upon a Film</p>
+        <img src={media("logo.jpg")} alt="Once Upon a Film" className="h-24 w-24 md:h-28 md:w-28 object-contain" />
+        <p className="mono text-[11px] text-muted-foreground text-center md:text-right leading-6 break-words"><a href={enquiryLink()} className="inline-flex min-h-11 items-center hover:text-primary">{STUDIO_EMAIL}</a><br className="md:hidden" /> · © {new Date().getFullYear()}</p>
       </footer>
       <FilmModal film={film} list={modalList} onChange={setFilm} />
       <BriefModal open={brief} onOpenChange={setBrief} />
