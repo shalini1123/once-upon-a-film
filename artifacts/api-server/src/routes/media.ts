@@ -4,7 +4,7 @@ import { getStudioMediaFile } from "../lib/mediaStorage";
 const router: IRouter = Router();
 const films = new Set([
   "showreel.mp4", "showreel-framed.mp4", "showreel-nine-films.mp4", "fitness.mp4", "vidya-screening.mp4", "retakes.mp4",
-  "dlf.mp4", "samsung.mp4", "zindaginama.mp4", "hindustani.mp4",
+  "dlf.mp4", "samsung.mp4", "zindaginama.mp4", "hindustani.mp4", "blenders-pride.mp4",
   "isuzu.mp4", "raymond.mp4", "hornbill.mp4",
 ]);
 const sizes = new Map<string, number>();
