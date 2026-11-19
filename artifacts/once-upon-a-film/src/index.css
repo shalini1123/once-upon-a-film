@@ -94,6 +94,37 @@
 }
 
 html { scroll-behavior: smooth; background: hsl(var(--background)); }
+html { scroll-padding-top: 6rem; }
+body { min-width: 280px; overflow-wrap: break-word; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+button, a { touch-action: manipulation; }
+.showreel { min-height: 100svh; }
+.showreel-content { padding-top: 9rem; padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+.site-nav { padding-top: env(safe-area-inset-top); height: calc(5rem + env(safe-area-inset-top)); }
+.mobile-navigation { max-height: calc(100dvh - 5rem - env(safe-area-inset-top)); overflow-y: auto; }
+.brief-dialog { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+.brief-dialog label { min-width: 0; }
+.film-dialog { padding-top: max(1.5rem, env(safe-area-inset-top)); padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+.film-dialog-player { max-height: 60dvh; }
+@media (min-width: 768px) {
+  .showreel { min-height: max(100svh, 640px); }
+  .showreel-content { padding-bottom: max(2.5rem, env(safe-area-inset-bottom)); }
+}
+@media (max-width: 767px) {
+  #studio, #work, #founder, #contact { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .showreel { min-height: 100svh; }
+  .showreel-content { padding-top: 6rem; padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+  .showreel-content > div.grid { grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; }
+  .showreel-content > ol { margin-top: 1rem; }
+  .reel-title { font-size: clamp(2rem, 5vw, 3rem); }
+  .film-dialog { justify-content: flex-start; padding-top: max(0.75rem, env(safe-area-inset-top)); padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+  .film-dialog-player { max-height: 48dvh; }
+}
+@media (hover: none), (pointer: coarse) {
+  .film-play { opacity: 1; transform: none; }
+}
 body::after { content:''; position:fixed; inset:0; pointer-events:none; z-index:100; opacity:.06; mix-blend-mode: overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 .serif { font-family: var(--app-font-serif); font-weight: 400; }
