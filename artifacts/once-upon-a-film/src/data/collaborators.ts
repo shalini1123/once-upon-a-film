@@ -17,4 +17,4 @@ export const BRANDS = [
   { name: "Tokyo 2020 Olympics", logo: "tokyo-2020" },
 ];
 
-export const ARTISTS = ["Shahid Kapoor", "Vidya Balan", "Ananya Birla", "AR Rahman"];
+export const ARTISTS = ["Shahid Kapoor", "Vidya Balan", "Ananya Birla", "AR Rahman", "Irrfan Khan", "Alia Bhatt", "Wendell Rodricks", "Varun Dhawan"];
