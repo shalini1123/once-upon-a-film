@@ -15,7 +15,7 @@ internal white lettering was preserved by removing only its exterior background.
 | Samsung | https://www.pngall.com/wp-content/uploads/13/Samsung-Logo-Transparent.png | Trimmed and resized |
 | Isuzu | https://www.pngarts.com/files/18/Isuzu-Logo-PNG-Image.png | Trimmed and resized |
 | Sony LIV | https://www.freelogovectors.net/wp-content/uploads/2021/12/sonyliv-logo-freelogovectors.net_-400x400.png | Trimmed and resized |
-| Applause | https://www.applauseentertainment.in/images/applause-logo.png | Cropped to the shared APPLAUSE mark, without the Productions descriptor |
+| Applause | User upload: applause-logo_1795062703394.png | Preserved the complete supplied logo and its original transparency |
 | Tata | https://images.seeklogo.com/logo-png/13/1/tata-logo-png_seeklogo-135877.png | Trimmed and resized |
 | Cinthol | User upload: cinthol_1795062336700.webp | Trimmed white margins and resized; preserved supplied red artwork |
 | Nike | https://cdn.worldvectorlogo.com/logos/nike-4-2.svg | Rasterised and resized |
