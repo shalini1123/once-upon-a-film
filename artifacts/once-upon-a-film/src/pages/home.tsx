@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Play, Pause, ArrowUpRight, Menu, X } from "lucide-react";
+import { Play, ArrowUpRight, Menu, X } from "lucide-react";
 import { FILMS, REEL_ORDER, SEGMENT, CATEGORY_LABEL, Category, Film, byId, media, poster } from "@/data/films";
 import { FilmModal, BriefModal } from "@/components/modals";
 import { STUDIO_EMAIL, enquiryLink } from "@/data/contact";
@@ -58,7 +58,6 @@ function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
   }, []);
   const film = byId(REEL_ORDER[idx]);
   const seek = (i: number) => { if (!v.current) return; v.current.currentTime = i * SEGMENT + 0.05; setIdx(i); v.current.play().catch(() => {}); };
-  const toggle = () => { const el = v.current; if (!el) return; el.paused ? el.play().catch(() => {}) : el.pause(); };
 
   return (
     <section id="top" className="showreel relative flex flex-col overflow-hidden bg-black" aria-label="Showreel">
@@ -84,7 +83,6 @@ function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
             <button onClick={() => onWatch(film)} className="group flex items-center justify-center gap-3 bg-primary text-primary-foreground px-5 py-4 font-semibold hover:bg-foreground transition-colors min-h-14" data-testid="button-watch-reel">
               <Play className="h-4 w-4 fill-current" />Watch the film
             </button>
-            <button onClick={toggle} aria-label={playing ? "Pause showreel" : "Play showreel"} className="h-14 w-14 shrink-0 grid place-items-center border border-white/30 hover:border-primary hover:text-primary transition-colors" data-testid="button-reel-pause">{playing ? <Pause className="h-5 w-5" /> : <Play className="h-5 w-5" />}</button>
           </div>
         </div>
         <ol className="mt-6 md:mt-8 grid grid-cols-5 sm:grid-cols-10 gap-x-3 gap-y-1" aria-label="Showreel chapters">
