@@ -51,25 +51,22 @@ function Nav({ onBrief }: { onBrief: () => void }) {
 function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
   const v = useRef<HTMLVideoElement>(null);
   const [idx, setIdx] = useState(0);
-  const [playing, setPlaying] = useState(true);
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.current?.pause(); setPlaying(false); }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.current?.pause(); }
   }, []);
   const film = byId(REEL_ORDER[idx]);
-  const seek = (i: number) => { if (!v.current) return; v.current.currentTime = i * SEGMENT + 0.05; setIdx(i); v.current.play().catch(() => {}); };
 
   return (
     <section id="top" className="showreel relative flex flex-col overflow-hidden bg-black" aria-label="Showreel">
       <video
-        ref={v} src="/api/media/showreel-framed.mp4" poster={media("fitness.jpg")}
+        ref={v} src="/api/media/showreel-nine-films.mp4" poster={media("fitness.jpg")}
         autoPlay muted loop playsInline preload="auto"
         onTimeUpdate={(e) => setIdx(Math.min(REEL_ORDER.length - 1, Math.floor(e.currentTarget.currentTime / SEGMENT)))}
-        onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
-        className={`absolute inset-0 w-full h-full ${idx === 1 ? "object-contain" : "object-cover"}`} data-testid="video-showreel" aria-hidden="true"
+        className="absolute inset-0 w-full h-full object-cover" data-testid="video-showreel" aria-hidden="true"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-background via-black/20 to-black/40" />
       <div className="showreel-content relative mt-auto px-5 md:px-10 pb-8 md:pb-10">
-        <p className="mono text-xs text-primary mb-4">Showreel — now showing {pad(idx + 1)}</p>
+        <p className="mono text-xs text-primary mb-4">Showreel — now showing</p>
         <div className="grid lg:grid-cols-[minmax(0,1fr)_auto] gap-6 lg:gap-8 items-end">
           <div className="min-w-0">
             <h1 className="sr-only">Once Upon a Film — a creative studio rooted in storytelling</h1>
@@ -84,19 +81,6 @@ function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
             </button>
           </div>
         </div>
-        <ol className="mt-6 md:mt-8 grid grid-cols-5 sm:grid-cols-10 gap-x-3 gap-y-1" aria-label="Showreel chapters">
-          {REEL_ORDER.map((id, i) => (
-            <li key={id}>
-              <button onClick={() => seek(i)} aria-label={`Chapter ${i + 1}: ${byId(id).title}`} aria-current={i === idx} className="group w-full min-h-11 text-left py-2" data-testid={`button-segment-${i + 1}`}>
-                <span className="block h-[3px] bg-white/20 overflow-hidden">
-                  {i < idx && <span className="block h-full bg-primary/70" />}
-                  {i === idx && <span key={`${id}-${playing}`} className="block h-full bg-primary origin-left" style={{ animation: playing ? `seg ${SEGMENT}s linear forwards` : "none", transform: playing ? undefined : "scaleX(.5)" }} />}
-                </span>
-                <span className={`mono text-[10px] md:text-xs mt-2 block transition-colors ${i === idx ? "text-primary" : "text-white/50 group-hover:text-white"}`}>{pad(i + 1)}</span>
-              </button>
-            </li>
-          ))}
-        </ol>
       </div>
     </section>
   );

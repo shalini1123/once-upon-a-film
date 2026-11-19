@@ -11,9 +11,9 @@ ONCE UPON A FILM is a creative studio rooted in storytelling, making visuals for
 
 The homepage Genesis copy is: “Once Upon a Film is a creative studio rooted in storytelling. We string together scripts, concepts, design and strategy to produce moving visuals that drive impact. Born from a childhood ambition, we have morphed into a trusted creative partner for brands, institutions and the government.”
 
-The homepage autoplay reel must begin with “Can Fitness Alone Prevent Cancer?”, then Vidya Balan's screening film, Life Mein Hamesha Retakes, DLF Mall, Shahid Kapoor Samsung, Zindaginama, Hindustani Way, ISUZU, Raymond, and Hornbill.
+The homepage autoplay reel must begin with “Can Fitness Alone Prevent Cancer?”, then Life Mein Hamesha Retakes, DLF Mall, Shahid Kapoor Samsung, Zindaginama, Hindustani Way, ISUZU, Raymond, and Hornbill. Exclude Vidya Balan's cancer-screening film from the hero reel, but retain it in the Screening Room. Do not show reel numbers or progress bars.
 
-**Why:** The user explicitly clarified that the fitness film comes before the screening film, correcting the original numbered list's missing first entry.
+**Why:** The user clarified the fitness opening, later explicitly removed the screening film from the hero, and requested no reel numbers or progress bars.
 
 **How to apply:** Keep this order when replacing or regenerating the showreel.
 

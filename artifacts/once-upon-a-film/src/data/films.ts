@@ -27,7 +27,7 @@ export const FILMS: Film[] = [
   { id: "fitness", title: "Can Fitness Alone Prevent Cancer?", client: "Sanjeevani", category: "impact" },
 ];
 
-export const REEL_ORDER = ["fitness", "vidya-screening", "retakes", "dlf", "samsung", "zindaginama", "hindustani", "isuzu", "raymond", "hornbill"];
+export const REEL_ORDER = ["fitness", "retakes", "dlf", "samsung", "zindaginama", "hindustani", "isuzu", "raymond", "hornbill"];
 export const SEGMENT = 6;
 
 const BASE = import.meta.env.BASE_URL;
