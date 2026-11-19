@@ -73,16 +73,16 @@
   --background: 195 30% 5%; --foreground: 190 30% 94%;
   --border: 193 20% 18%; --card: 195 26% 8%; --card-foreground: 190 30% 94%; --card-border: 193 20% 16%;
   --sidebar: 195 26% 8%; --sidebar-foreground: 190 30% 94%; --sidebar-border: 193 20% 16%;
-  --sidebar-primary: 193 70% 62%; --sidebar-primary-foreground: 195 30% 5%; --sidebar-accent: 195 20% 14%;
-  --sidebar-accent-foreground: 190 30% 94%; --sidebar-ring: 193 70% 62%;
+  --sidebar-primary: 193 38% 76%; --sidebar-primary-foreground: 195 30% 5%; --sidebar-accent: 195 20% 14%;
+  --sidebar-accent-foreground: 190 30% 94%; --sidebar-ring: 193 38% 76%;
   --popover: 195 26% 8%; --popover-foreground: 190 30% 94%; --popover-border: 193 20% 16%;
-  --primary: 193 70% 62%; --primary-foreground: 195 30% 5%;
+  --primary: 193 38% 76%; --primary-foreground: 195 30% 5%;
   --secondary: 195 20% 12%; --secondary-foreground: 190 30% 94%;
   --muted: 195 20% 11%; --muted-foreground: 192 12% 62%;
   --accent: 14 88% 64%; --accent-foreground: 195 30% 5%;
   --destructive: 0 70% 55%; --destructive-foreground: 0 0% 98%;
-  --input: 193 20% 24%; --ring: 193 70% 62%;
-  --chart-1: 193 70% 62%; --chart-2: 14 88% 64%; --chart-3: 45 80% 70%; --chart-4: 190 30% 80%; --chart-5: 200 30% 40%;
+  --input: 193 20% 24%; --ring: 193 38% 76%;
+  --chart-1: 193 38% 76%; --chart-2: 14 88% 64%; --chart-3: 45 80% 70%; --chart-4: 190 30% 80%; --chart-5: 200 30% 40%;
   --app-font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
   --app-font-serif: 'Instrument Serif', Georgia, serif;
   --app-font-mono: 'Spline Sans Mono', monospace;
@@ -90,7 +90,7 @@
   --primary-border: hsl(var(--primary)); --secondary-border: hsl(var(--secondary)); --muted-border: hsl(var(--muted));
   --accent-border: hsl(var(--accent)); --destructive-border: hsl(var(--destructive));
   --sidebar-primary-border: hsl(var(--sidebar-primary)); --sidebar-accent-border: hsl(var(--sidebar-accent));
-  --sky: 193 70% 62%;
+  --sky: 193 38% 76%;
 }
 
 html { scroll-behavior: smooth; background: hsl(var(--background)); }
