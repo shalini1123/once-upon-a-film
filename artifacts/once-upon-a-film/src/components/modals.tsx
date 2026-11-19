@@ -29,8 +29,8 @@ export function FilmModal({ film, list, onChange }: { film: Film | null; list: F
                   <X className="h-5 w-5" />
                 </D.Close>
               </div>
-              <div className="film-dialog-player max-w-6xl w-full mx-auto aspect-video bg-black shrink-0">
-                <video key={film.id} src={filmSrc(film.id)} poster={poster(film.id)} controls autoPlay playsInline className="w-full h-full object-contain" data-testid="video-film" />
+              <div className="film-dialog-player max-w-6xl w-full mx-auto flex justify-center shrink-0">
+                <video key={film.id} src={filmSrc(film.id)} poster={poster(film.id)} controls autoPlay playsInline className="block w-auto h-auto max-w-full object-contain bg-black" data-testid="video-film" />
               </div>
               <div className="max-w-6xl w-full mx-auto flex shrink-0 justify-between gap-2 mt-4 mono text-xs">
                 <button onClick={() => go(-1)} className="flex min-h-11 items-center gap-2 py-2 hover:text-primary transition-colors" data-testid="button-prev-film"><ChevronLeft className="h-4 w-4" />Previous</button>

@@ -30,7 +30,7 @@ function Nav({ onBrief }: { onBrief: () => void }) {
     <header className={`fixed top-0 inset-x-0 z-40 transition-colors duration-500 ${solid || open ? "bg-background/90 backdrop-blur-md" : "bg-gradient-to-b from-black/60 to-transparent"}`}>
       <nav className="site-nav flex items-center justify-between px-5 md:px-10" aria-label="Main">
         <a href="#top" className="flex items-center gap-3" data-testid="link-home">
-          <img src={media("logo.jpg")} alt="Once Upon a Film logo" className="h-16 w-16 md:h-20 md:w-20 object-contain" />
+          <img src={media("logo.webp")} alt="Once Upon a Film logo" width={80} height={80} fetchPriority="high" decoding="async" className="h-16 w-16 md:h-20 md:w-20 object-contain" />
         </a>
         <div className="hidden md:flex items-center gap-10 text-sm">
           {links.map(([l, h]) => <a key={h} href={h} className="relative py-1 after:absolute after:left-0 after:bottom-0 after:h-px after:w-full after:bg-primary after:scale-x-0 after:origin-left hover:after:scale-x-100 after:transition-transform" data-testid={`link-${l.toLowerCase()}`}>{l}</a>)}
@@ -105,7 +105,7 @@ function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
 function Genesis() {
   return (
     <section id="studio" className="relative px-5 md:px-10 py-28 md:py-44 overflow-hidden">
-      <img src={media("logo.jpg")} alt="" aria-hidden className="drift absolute -right-24 top-16 w-[420px] opacity-[0.07] rotate-6 hidden md:block" />
+      <img src={media("logo.webp")} alt="" aria-hidden width={512} height={512} loading="lazy" decoding="async" className="drift absolute -right-24 top-16 w-[420px] opacity-[0.07] rotate-6 hidden md:block" />
       <p className="reveal mono text-xs text-primary mb-10">Genesis — Chapter one</p>
       <p className="reveal text-[clamp(1.7rem,3.6vw,3.4rem)] leading-[1.12] tracking-[-0.02em] max-w-6xl font-medium" data-testid="text-genesis">
         {GENESIS}
@@ -215,7 +215,7 @@ export default function Home() {
       <Founder />
       <Closing onBrief={() => setBrief(true)} />
       <footer className="px-5 md:px-10 py-10 border-t border-border flex flex-col md:flex-row gap-6 justify-between items-center">
-        <img src={media("logo.jpg")} alt="Once Upon a Film" className="h-24 w-24 md:h-28 md:w-28 object-contain" />
+        <img src={media("logo.webp")} alt="Once Upon a Film" width={112} height={112} loading="lazy" decoding="async" className="h-24 w-24 md:h-28 md:w-28 object-contain" />
         <p className="mono text-[11px] text-muted-foreground text-center md:text-right leading-6 break-words"><a href={enquiryLink()} className="inline-flex min-h-11 items-center hover:text-primary">{STUDIO_EMAIL}</a><br className="md:hidden" /> · © {new Date().getFullYear()}</p>
       </footer>
       <FilmModal film={film} list={modalList} onChange={setFilm} />

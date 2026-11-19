@@ -105,7 +105,7 @@ button, a { touch-action: manipulation; }
 .brief-dialog { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
 .brief-dialog label { min-width: 0; }
 .film-dialog { padding-top: max(1.5rem, env(safe-area-inset-top)); padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
-.film-dialog-player { max-height: 60dvh; }
+.film-dialog-player video { max-height: 60dvh; }
 @media (min-width: 768px) {
   .showreel { min-height: max(100svh, 640px); }
   .showreel-content { padding-bottom: max(2.5rem, env(safe-area-inset-bottom)); }
@@ -120,7 +120,7 @@ button, a { touch-action: manipulation; }
   .showreel-content > ol { margin-top: 1rem; }
   .reel-title { font-size: clamp(2rem, 5vw, 3rem); }
   .film-dialog { justify-content: flex-start; padding-top: max(0.75rem, env(safe-area-inset-top)); padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
-  .film-dialog-player { max-height: 48dvh; }
+  .film-dialog-player video { max-height: 48dvh; }
 }
 @media (hover: none), (pointer: coarse) {
   .film-play { opacity: 1; transform: none; }
