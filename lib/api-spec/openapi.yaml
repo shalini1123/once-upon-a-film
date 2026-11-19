@@ -1,0 +1,72 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+paths:
+  /media/{filename}:
+    get:
+      operationId: getStudioFilm
+      summary: Stream a public studio film with byte-range support
+      parameters:
+        - in: path
+          name: filename
+          required: true
+          schema:
+            type: string
+            pattern: '^[a-z-]+\.mp4$'
+        - in: header
+          name: Range
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Full video
+          content:
+            video/mp4:
+              schema:
+                type: string
+                format: binary
+        "206":
+          description: Requested video byte range
+          content:
+            video/mp4:
+              schema:
+                type: string
+                format: binary
+        "404":
+          description: Film not found
+        "416":
+          description: Invalid byte range
+        "503":
+          description: Film storage temporarily unavailable
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+

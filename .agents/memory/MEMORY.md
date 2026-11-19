@@ -1,0 +1,2 @@
+- [Studio identity and reel](studio-identity.md) — Studio positioning, supplied Genesis copy, and the user-confirmed opening film order.
+- [Storage compatibility](storage-compatibility.md) — Keep the Google Cloud Storage SDK compatible with Replit's sidecar authentication.

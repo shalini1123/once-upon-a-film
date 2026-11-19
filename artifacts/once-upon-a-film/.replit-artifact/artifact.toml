@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "ONCE UPON A FILM"
+description = "A cinematic creative studio portfolio showcasing original brand films, the studio story, and founder and producer Shalini Poddar."
+version = "1.0.0"
+id = "artifacts/once-upon-a-film"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20057
+
+[services.development]
+run = "pnpm --filter @workspace/once-upon-a-film run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/once-upon-a-film", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/once-upon-a-film/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20057"
+BASE_PATH = "/"
