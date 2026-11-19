@@ -25,7 +25,7 @@ export const FILMS: Film[] = [
   { id: "raymond", title: "Custom Tailoring", client: "Raymond", category: "brand" },
   { id: "hornbill", title: "Hornbill", client: "Hornbill Festival", category: "culture" },
   { id: "fitness", title: "Can Fitness Alone Prevent Cancer?", client: "Sanjeevani", category: "impact" },
-  { id: "blenders-pride", title: "Taste Life in Style", client: "Blenders Pride", category: "culture" },
+  { id: "blenders-pride", title: "Wendell Rodricks - Blender's Pride Magical Nights", client: "Blender's Pride", category: "culture" },
 ];
 
 export const REEL_ORDER = ["fitness", "retakes", "dlf", "samsung", "zindaginama", "hindustani", "isuzu", "raymond", "hornbill"];
