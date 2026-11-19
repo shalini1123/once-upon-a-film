@@ -4,7 +4,6 @@ export const BRANDS = [
   { name: "DLF", logo: "dlf" },
   { name: "Samsung", logo: "samsung" },
   { name: "Isuzu", logo: "isuzu" },
-  { name: "Raymond", logo: "raymond" },
   { name: "Sony Liv", logo: "sony-liv" },
   { name: "Applause Pictures", logo: "applause" },
   { name: "Tata", logo: "tata" },
