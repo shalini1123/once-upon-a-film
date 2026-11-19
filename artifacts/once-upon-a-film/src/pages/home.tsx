@@ -162,7 +162,7 @@ function Founder() {
         <span className="absolute -bottom-4 -left-4 md:-left-6 bg-primary text-primary-foreground mono text-xs px-4 py-2">Founder &amp; Producer</span>
       </div>
       <div className="md:col-span-7 md:pl-10">
-        <p className="reveal mono text-xs text-primary">The person behind the camera</p>
+        <p className="reveal mono text-xs text-primary">THE PERSON BEHIND THE SCENES</p>
         <h2 className="reveal text-[clamp(3rem,8vw,7.5rem)] leading-[0.88] font-bold tracking-[-0.04em] mt-5" data-testid="text-founder-name">Shalini<br /><span className="serif italic font-normal">Poddar</span></h2>
         <p className="reveal mt-8 text-xl text-muted-foreground max-w-xl">Founder &amp; Producer of Once Upon a Film. A studio born from a childhood ambition — and built, one film at a time, into a creative partner for brands, institutions and the government.</p>
         <img src={media("shalini-2.jpeg")} alt="Shalini Poddar, standing with arms folded" className="reveal mt-12 w-full max-w-md aspect-[3/2] object-cover object-[50%_25%]" />
