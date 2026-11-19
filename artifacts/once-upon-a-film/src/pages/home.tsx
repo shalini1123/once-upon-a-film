@@ -62,11 +62,11 @@ function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
   return (
     <section id="top" className="showreel relative flex flex-col overflow-hidden bg-black" aria-label="Showreel">
       <video
-        ref={v} src="/api/media/showreel.mp4" poster={media("fitness.jpg")}
+        ref={v} src="/api/media/showreel-framed.mp4" poster={media("fitness.jpg")}
         autoPlay muted loop playsInline preload="auto"
         onTimeUpdate={(e) => setIdx(Math.min(REEL_ORDER.length - 1, Math.floor(e.currentTarget.currentTime / SEGMENT)))}
         onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
-        className="absolute inset-0 w-full h-full object-cover" data-testid="video-showreel" aria-hidden="true"
+        className={`absolute inset-0 w-full h-full ${idx === 1 ? "object-contain" : "object-cover"}`} data-testid="video-showreel" aria-hidden="true"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-background via-black/20 to-black/40" />
       <div className="showreel-content relative mt-auto px-5 md:px-10 pb-8 md:pb-10">
