@@ -16,3 +16,9 @@ The homepage autoplay reel must begin with “Can Fitness Alone Prevent Cancer?�
 **Why:** The user explicitly clarified that the fitness film comes before the screening film, correcting the original numbered list's missing first entry.
 
 **How to apply:** Keep this order when replacing or regenerating the showreel.
+
+The Hornbill film was made for Hornbill Festival, not a generic “festival promo.”
+
+**Why:** The user explicitly corrected the film's attribution.
+
+**How to apply:** Credit Hornbill Festival in portfolio and showreel copy.

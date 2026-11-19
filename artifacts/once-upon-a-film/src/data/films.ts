@@ -23,7 +23,7 @@ export const FILMS: Film[] = [
   { id: "hindustani", title: "Hindustani Way", client: "A. R. Rahman × Ananya Birla", category: "culture" },
   { id: "isuzu", title: "Your Success Multiplier", client: "ISUZU D-MAX", category: "brand" },
   { id: "raymond", title: "Custom Tailoring", client: "Raymond", category: "brand" },
-  { id: "hornbill", title: "Hornbill", client: "Festival promo", category: "culture" },
+  { id: "hornbill", title: "Hornbill", client: "Hornbill Festival", category: "culture" },
   { id: "fitness", title: "Can Fitness Alone Prevent Cancer?", client: "Sanjeevani", category: "impact" },
 ];
 

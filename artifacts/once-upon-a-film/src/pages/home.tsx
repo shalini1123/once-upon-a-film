@@ -173,7 +173,7 @@ function Work({ onOpen, filter, setFilter, list }: { onOpen: (f: Film) => void; 
 }
 
 function Marquee() {
-  const names = FILMS.map((f) => f.client).filter((c, i, a) => a.indexOf(c) === i && c !== "Festival promo");
+  const names = FILMS.map((f) => f.client).filter((c, i, a) => a.indexOf(c) === i);
   const row = [...names, ...names];
   return (
     <div className="py-10 border-y border-border overflow-hidden bg-primary text-primary-foreground" aria-label="Clients and collaborators">
