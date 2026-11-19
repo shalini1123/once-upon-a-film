@@ -26,6 +26,13 @@ export const FILMS: Film[] = [
   { id: "hornbill", title: "Hornbill", client: "Hornbill Festival", category: "culture" },
   { id: "fitness", title: "Can Fitness Alone Prevent Cancer?", client: "Sanjeevani", category: "impact" },
   { id: "blenders-pride", title: "Wendell Rodricks - Blender's Pride Magical Nights", client: "Blender's Pride", category: "culture" },
+  { id: "tata-tigor", title: "Tata Tigor", client: "Tata Motors", category: "brand" },
+  { id: "idee-eyewear", title: "Alia & Varun in IDEE Eyewear!", client: "IDEE Eyewear", category: "brand" },
+  { id: "spykar-women", title: "Women’s Collection", client: "Spykar", category: "brand" },
+  { id: "cinthol-summer-fresh", title: "The Summer Fresh Range", client: "Cinthol", note: "Lime & Cool", category: "brand" },
+  { id: "syska-led", title: "LED Lights", client: "Syska", note: "featuring Irrfan Khan", category: "brand" },
+  { id: "yepme-watches", title: "Analog-Digital Watches", client: "Yepme", category: "brand" },
+  { id: "rock-it", title: "rock.it", client: "rock.it", category: "brand" },
 ];
 
 export const REEL_ORDER = ["fitness", "retakes", "dlf", "samsung", "zindaginama", "hindustani", "isuzu", "raymond", "hornbill"];
