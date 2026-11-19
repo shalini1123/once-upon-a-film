@@ -7,6 +7,7 @@ const films = new Set([
   "dlf.mp4", "samsung.mp4", "zindaginama.mp4", "hindustani.mp4", "blenders-pride.mp4",
   "tata-tigor.mp4", "idee-eyewear.mp4", "spykar-women.mp4", "cinthol-summer-fresh.mp4",
   "syska-led.mp4", "yepme-watches.mp4", "rock-it.mp4",
+  "zee-sargam.mp4", "when-im-alone.mp4",
   "isuzu.mp4", "raymond.mp4", "hornbill.mp4",
 ]);
 const sizes = new Map<string, number>();

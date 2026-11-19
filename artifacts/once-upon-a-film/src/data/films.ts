@@ -33,6 +33,8 @@ export const FILMS: Film[] = [
   { id: "syska-led", title: "LED Lights", client: "Syska", note: "featuring Irrfan Khan", category: "brand" },
   { id: "yepme-watches", title: "Analog-Digital Watches", client: "Yepme", category: "brand" },
   { id: "rock-it", title: "rock.it", client: "rock.it", category: "brand" },
+  { id: "zee-sargam", title: "ZEE Sargam Promo", client: "ZEE", category: "culture" },
+  { id: "when-im-alone", title: "When I’m Alone", client: "Ananya Birla", category: "culture" },
 ];
 
 export const REEL_ORDER = ["fitness", "retakes", "dlf", "samsung", "zindaginama", "hindustani", "isuzu", "raymond", "hornbill"];
