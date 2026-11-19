@@ -21,7 +21,7 @@ export function CollaboratorTickers() {
               <ul key={copy} className="ticker-group" aria-hidden={copy === 1 ? true : undefined}>
                 {BRANDS.map((brand, i) => (
                   <li key={`${brand.logo}-${i}`} className="brand-tile">
-                    <img src={media(`logos/${brand.logo}.png`)} alt={brand.name} data-brand={brand.logo} width="144" height="64" loading="eager" decoding="async" />
+                    <img src={media(`logos/${brand.logo}.png?v=transparent`)} alt={brand.name} width="144" height="64" loading="eager" decoding="async" />
                   </li>
                 ))}
               </ul>

@@ -22,3 +22,9 @@ The Hornbill film was made for Hornbill Festival, not a generic “festival prom
 **Why:** The user explicitly corrected the film's attribution.
 
 **How to apply:** Credit Hornbill Festival in portfolio and showreel copy.
+
+Ticker logos must be genuinely transparent, without white boxes or captions. Raymond appears only once in each ticker cycle.
+
+**Why:** The user reiterated that white boxes must be removed; CSS blending alone did not meet their expectation.
+
+**How to apply:** Remove backgrounds from the image files themselves, including replacement uploads, rather than relying on blending to hide white pixels.

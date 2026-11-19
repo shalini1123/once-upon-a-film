@@ -3,6 +3,10 @@
 These locally hosted assets identify the organisations supplied by the studio.
 They are trademarks of their respective owners. No logo files are hotlinked at runtime.
 
+All ticker PNGs have genuine alpha transparency, not CSS blend-mode masking.
+White matte backgrounds were removed from the artwork. The Sony LIV logo's
+internal white lettering was preserved by removing only its exterior background.
+
 | Asset | Source | Preparation |
 | --- | --- | --- |
 | Sanjeevani | https://images.firstpost.com/uploads/2023/09/Sanjeevani-News18-Network-Federal-Bank-Hormis-Memorial-Foundation-Tata-Trusts-cancer.png | Cropped the campaign wordmark and tagline; monochrome for readability |
