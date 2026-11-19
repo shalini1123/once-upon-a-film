@@ -36,6 +36,8 @@ export const FILMS: Film[] = [
   { id: "rock-it", title: "rock.it", client: "rock.it", category: "brand" },
   { id: "zee-sargam", title: "ZEE Sargam Promo", client: "ZEE", category: "culture" },
   { id: "when-im-alone", title: "When I’m Alone", client: "Ananya Birla", category: "culture" },
+  { id: "lovesutra", title: "Love Sutra", client: "Kantipur Cinemas", category: "docu" },
+  { id: "changemakers", title: "The Changemakers", client: "Z by HP", note: "featuring photographer Jody MacDonald", category: "docu" },
 ];
 
 export const REEL_ORDER = ["fitness", "retakes", "dlf", "samsung", "zindaginama", "hindustani", "isuzu", "raymond", "hornbill"];
