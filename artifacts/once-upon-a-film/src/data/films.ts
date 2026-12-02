@@ -46,5 +46,7 @@ export const SEGMENT = 6;
 const BASE = import.meta.env.BASE_URL;
 export const media = (p: string) => `${BASE}media/${p}`;
 export const poster = (id: string) => media(`${id === "vidya-screening" ? "vidya-screening-alternate" : id}.jpg`);
-export const filmSrc = (id: string) => `/api/media/${id}.mp4`;
+// Public, existing Blob files: direct CDN playback, no API proxy or transcoding.
+const VIDEO_BASE = "https://65rlajcf9uidkqj1.public.blob.vercel-storage.com/ouaf";
+export const filmSrc = (id: string) => `${VIDEO_BASE}/${encodeURIComponent(id)}.mp4`;
 export const byId = (id: string) => FILMS.find((f) => f.id === id)!;
