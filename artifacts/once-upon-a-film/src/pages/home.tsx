@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Play, ArrowUpRight, Menu, X } from "lucide-react";
-import { FILMS, REEL_ORDER, SEGMENT, CATEGORY_LABEL, Category, Film, byId, media, poster } from "@/data/films";
+import { FILMS, REEL_ORDER, SEGMENT, CATEGORY_LABEL, Category, Film, byId, media, poster, filmSrc } from "@/data/films";
 import { FilmModal, BriefModal } from "@/components/modals";
 import { STUDIO_EMAIL, enquiryLink } from "@/data/contact";
 import { CollaboratorTickers } from "@/components/collaborator-tickers";
@@ -48,19 +48,45 @@ function Nav({ onBrief }: { onBrief: () => void }) {
   );
 }
 
-function Hero({ onWatch }: { onWatch: (f: Film) => void }) {
+function Hero({ onWatch, paused }: { onWatch: (f: Film) => void; paused: boolean }) {
   const v = useRef<HTMLVideoElement>(null);
   const [idx, setIdx] = useState(0);
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.current?.pause(); }
-  }, []);
+    const video = v.current;
+    if (!video) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let inView = true;
+    let disposed = false;
+    const syncPlayback = () => {
+      if (!disposed && inView && !document.hidden && !motion.matches && !paused) {
+        void video.play().catch(() => { /* Keep the poster if autoplay is blocked. */ });
+      } else {
+        video.pause();
+      }
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      syncPlayback();
+    });
+    observer.observe(video);
+    document.addEventListener("visibilitychange", syncPlayback);
+    motion.addEventListener("change", syncPlayback);
+    syncPlayback();
+    return () => {
+      disposed = true;
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", syncPlayback);
+      motion.removeEventListener("change", syncPlayback);
+      video.pause();
+    };
+  }, [paused]);
   const film = byId(REEL_ORDER[idx]);
 
   return (
     <section id="top" className="showreel relative flex flex-col overflow-hidden bg-black" aria-label="Showreel">
       <video
-        ref={v} src="/api/media/showreel-nine-films.mp4" poster={media("fitness.jpg")}
-        autoPlay muted loop playsInline preload="auto"
+        ref={v} src={filmSrc("showreel-nine-films")} poster={media("fitness.jpg")}
+        muted loop playsInline preload="metadata"
         onTimeUpdate={(e) => setIdx(Math.min(REEL_ORDER.length - 1, Math.floor(e.currentTarget.currentTime / SEGMENT)))}
         className="absolute inset-0 w-full h-full object-cover" data-testid="video-showreel" aria-hidden="true"
       />
@@ -192,7 +218,7 @@ export default function Home() {
   return (
     <main className="min-h-[100dvh]">
       <Nav onBrief={() => setBrief(true)} />
-      <Hero onWatch={setFilm} />
+      <Hero onWatch={setFilm} paused={!!film || brief} />
       <Genesis />
       <CollaboratorTickers />
       <Work onOpen={setFilm} filter={filter} setFilter={setFilter} list={list} />
